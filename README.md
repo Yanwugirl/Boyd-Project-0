@@ -9,6 +9,10 @@ An interactive web piece about an ordinary object I took apart: an old universal
 - **Pictorial:** [docs/pictorial/Pictorial_Invisible_Costs_Project0.pdf](docs/pictorial/Pictorial_Invisible_Costs_Project0.pdf)
 - 中文说明: [README.zh-CN.md](README.zh-CN.md)
 
+## Video note
+
+Invisible Costs is an interactive web piece about an old universal charger that I took apart. A pixel-art version of the charger opens part by part, and each part shows one researched fact about its materials, manufacture, use or disposal, with its source and limits, loaded from a JSON file. I used my own teardown photographs, Piskel pixel art, HTML, CSS and JavaScript, a small Node.js server and a local language model (gemma3:1b through Ollama) for a clearly labelled 'Ask the charger' reflection. Next, I would add a second, contrasting model voice and a closing gesture where visitors leave their own repair story.
+
 ## What I did
 
 - Chose an ordinary object with a story: a universal charger made to reduce waste that became waste once phone batteries were sealed in.
