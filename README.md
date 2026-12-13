@@ -82,7 +82,7 @@ The public GitHub Pages version keeps the teardown, facts and charging. The *Ask
 | `assets/battery-reference.webp`, `earphone-reference.webp` | Reference photos used for the charging-scene drawings |
 | `media/Project0_Universal_Charger.mp4` | 53-second demo video |
 | `media/video_note.txt` | The ~100-word note that goes with the video |
-| `docs/pictorial/Pictorial_Invisible_Costs_Project0.pdf` / `.docx` | The pictorial: abstract, teardown, facts, translation, theory (Pietrusko, Rare Earthenware) and references |
+| `docs/pictorial/Pictorial_Invisible_Costs_Project0.pdf` / `.docx` | The pictorial (two A3 landscape spreads): abstract, teardown, facts, translation, theory (Pietrusko, Rare Earthenware) and references |
 | `docs/blogs/CT1_Week01.pdf` – `CT1_Week04.pdf` | My Creative Technologies 1 blog posts written during Project 0 |
 | `docs/blogs/Ideas_Week08.pdf` | Ideas in Art and Technology blog on Robert Gerard Pietrusko's lecture, used in the pictorial |
 
