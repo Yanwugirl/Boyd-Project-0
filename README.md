@@ -6,7 +6,16 @@ An interactive web piece about an ordinary object I took apart: an old universal
 
 - **Live page:** https://yanwugirl.github.io/Boyd-Project-0/charger.html
 - **Demo video (53 s):** [media/Project0_Universal_Charger.mp4](media/Project0_Universal_Charger.mp4)
+- **Pictorial:** [docs/pictorial/Pictorial_Invisible_Costs_Project0.pdf](docs/pictorial/Pictorial_Invisible_Costs_Project0.pdf)
 - 中文说明: [README.zh-CN.md](README.zh-CN.md)
+
+## What I did
+
+- Chose an ordinary object with a story: a universal charger made to reduce waste that became waste once phone batteries were sealed in.
+- Took it apart myself and photographed every step from a fixed camera, then turned the photos into a stop-motion film and an exploded view.
+- Cut each part out in Photoshop and redrew it as 32 × 32 pixel art in Piskel; the sprites became the buttons of the page.
+- Researched one fact per part and wrote, for each, what the source does and does not prove.
+- Built the interactive page (opening comic, teardown, charging scene) and an optional local AI reflection that is clearly labelled and kept apart from the facts.
 
 ## What you can do
 
@@ -17,6 +26,9 @@ An interactive web piece about an ordinary object I took apart: an old universal
 5. **Ask the charger (local only).** With Ollama running, a small local model (gemma3:1b) answers in the charger's voice, using only the fact on the card. The answer is labelled *AI-generated reflection* so it stays separate from the sourced facts.
 
 ## How it works
+
+The page is plain HTML, CSS and JavaScript with no build step. `script.js` reads `data/facts.json`, so facts can be changed without touching the code.
+
 
 | File | Role |
 |---|---|
@@ -36,6 +48,38 @@ An interactive web piece about an ordinary object I took apart: an old universal
 3. Open the address the window prints (usually http://127.0.0.1:8000/charger.html).
 
 The public GitHub Pages version keeps the teardown, facts and charging. The *Ask the charger* button needs the local server and Ollama, so it only works when run on your own computer.
+
+## Dependencies
+
+| Needed for | Dependency |
+|---|---|
+| Viewing the page | Any modern browser (works on GitHub Pages without installing anything) |
+| Running it locally | Node.js 18 or newer (only built-in modules are used, so there is no `npm install`) |
+| *Ask the charger* (optional) | [Ollama](https://ollama.com/download) with the `gemma3:1b` model |
+| Making the assets | Piskel (pixel art), Photoshop (cut-outs), a phone camera on a fixed stand |
+
+## File index
+
+| Path | What it is |
+|---|---|
+| `README.md` | This file |
+| `README.zh-CN.md` | The same notes in Chinese |
+| `charger.html` | The interactive page |
+| `opening.css`, `opening.js` | Opening pixel comic and its four choices |
+| `script.js` | Main interaction: parts, fact cards, charging scene, *Ask the charger* |
+| `style.css` | Layout, part positions and pixel scaling |
+| `data/facts.json` | Seven facts, one per part, each with source, link and scope note |
+| `server.js` | Local Node.js server and `/api/ask` bridge to Ollama |
+| `start.cmd` | Windows one-click start |
+| `assets/part-0.png` – `part-7.png` | Pixel-art sprites: the whole charger (0) and its seven parts |
+| `assets/*-photo.webp` | Photos of the real parts: shell, board, plug, contacts, wires, indicator lights, back case |
+| `assets/disassembly.webp` | Stop-motion frames of the teardown |
+| `assets/charger.png`, `charging-bolt.png`, `flat-battery.png`, `earphone.png` | Pixel art for the charging scene |
+| `assets/battery-reference.webp`, `earphone-reference.webp` | Reference photos used for the charging-scene drawings |
+| `media/Project0_Universal_Charger.mp4` | 53-second demo video |
+| `docs/pictorial/Pictorial_Invisible_Costs_Project0.pdf` / `.docx` | The pictorial: abstract, teardown, facts, translation, theory (Pietrusko, Rare Earthenware) and references |
+| `docs/blogs/CT1_Week01.pdf` – `CT1_Week04.pdf` | My Creative Technologies 1 blog posts written during Project 0 |
+| `docs/blogs/Ideas_Week08.pdf` | Ideas in Art and Technology blog on Robert Gerard Pietrusko's lecture, used in the pictorial |
 
 ## Research and honesty notes
 
